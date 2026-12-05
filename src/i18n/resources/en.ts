@@ -1,0 +1,171 @@
+const en = {
+  common: {
+    toggleTheme: "Toggle theme",
+    chooseLanguage: "Choose language",
+    decreaseValue: "Decrease",
+    increaseValue: "Increase",
+    github: "GitHub",
+    copyright: "© {{year}} {{appName}}.",
+    close: "Close",
+    toggleSidebar: "Toggle sidebar",
+  },
+  nav: {
+    calculators: "Calculators",
+    sidebarDescription: "Links to each dice calculator.",
+  },
+  dice: {
+    pageTitle: "Dice probabilities",
+    pageDescription: "Exact chances for fair dice.",
+    calculate: "Calculate",
+    formula: "Formula",
+    specificPlain:
+      "This page tells you the chance that one face shows up at least once. Enter how many dice you roll and how many sides each die has, then select Calculate. With 2 dice of 20 sides, the chance of at least one 20 is 9.75%.",
+    greaterPlain:
+      "This page tells you the chance that at least one die shows a number you pick, or a higher number. Enter how many dice, how many sides, and the lowest number that counts, then select Calculate. With 2 dice of 20 sides, the chance that at least one shows 15 or higher is 51%.",
+    complexPlain:
+      "This page tells you the chance that several dice each show a number you pick, or a higher number. Choose at least to count that many dice or more. Choose exactly to count only that many. Enter how many dice, how many sides, the lowest number that counts, and how many dice must reach it, then select Calculate. With 6 dice of 20 sides, the chance that at least 2 show 15 or higher is 57.98%.",
+    faceCountPlain:
+      "This page tells you the chance that one face you pick shows on exactly some number of dice, or on at least that many. Every face is equally likely. Choose at least to count that many dice or more. Choose exactly to count only that many. With 4 dice of 20 sides, the chance of exactly 3 ones is 0.0475%.",
+    sumPlain:
+      "This page tells you the chance that the dice add up to a total you pick, or to that total or more. You can add or subtract a fixed number. If you roll again when a die shows its highest face, each extra roll is added. Extra rolls stop after 10. The page also shows the average total. With 2 dice of 6 sides and nothing added, the chance of exactly 7 is 16.67%. The average total is 7.",
+    keepPlain:
+      "This page tells you the chance that the dice you keep reach a number you pick. You can keep the highest die, keep the lowest die, or set aside the lowest dice and add the rest. Setting dice aside works for up to 12 dice, with up to 12 sides each. With 2 dice of 20 sides, the chance the higher die is 15 or more is 51%.",
+    againstPlain:
+      "This page compares two rolls. It shows the chance the first total is higher, the chance the totals match, and the chance the first total is lower. Each roll uses its own dice, sides, and a number you add or subtract. One 6-sided die against another, with nothing added: the first total is higher 41.67% of the time, and the totals match 16.67% of the time.",
+    untilPlain:
+      "This page tells you how many rolls it takes before one face shows up. Every face is equally likely, so you only enter how many sides the die has. The average number of rolls equals the number of sides. On a die with 20 sides, the average wait is 20 rolls. After 14 rolls the chance is 50%. After 45 rolls the chance is 90%.",
+    specificWhen: "Use this when you need one chosen face to show up.",
+    greaterWhen: "Use this when you need one die to reach a number or higher.",
+    complexWhen: "Use this when you need several dice to reach a number or higher.",
+    faceCountWhen: "Use this when you need one chosen face on a set number of dice.",
+    sumWhen: "Use this when you need the dice to add up to a total.",
+    keepWhen: "Use this when you keep some dice and set the rest aside.",
+    againstWhen: "Use this when you compare one roll with another.",
+    untilWhen: "Use this when you are waiting for one face to show up.",
+    copyFormula: "Copy formula",
+    copyLatex: "Copy as LaTeX",
+    copyWolfram: "Copy as Wolfram Alpha",
+    copied: "Copied",
+    rollsLabel: "Dice (n)",
+    sidesLabel: "Sides (d)",
+    targetLabel: "Target (o)",
+    successesLabel: "Successes (k)",
+    modeLabel: "Count",
+    atLeast: "At least k",
+    exactly: "Exactly k",
+    resultLabel: "Probability",
+    fractionLabel: "Fraction",
+    oddsLabel: "Odds",
+    emptyResult: "Calculate to see the probability and chart.",
+    invalidInteger: "Enter a whole number.",
+    rollsRange: "Dice count must be from 1 to 200.",
+    sidesRange: "Sides must be from 2 to 1000.",
+    targetRange: "Target must be from 1 to the number of sides.",
+    successesRange: "Successes must be from 0 to the number of dice.",
+    chartDiceCount: "Dice",
+    chartTarget: "Target face",
+    chartSuccesses: "Successes",
+    chartProbability: "Probability",
+    chartExactly: "Exactly k",
+    chartAtLeast: "At least k",
+    chartOther: "Other counts",
+    specificTitle: "At least one specific face",
+    specificLead:
+      "This calculates the probability that one chosen face appears at least once in n rolls of a d-sided die.",
+    specificExample:
+      "For example, the probability of rolling at least one 20 on 2d20. Enter n as 2 and d as 20. The result is 9.75%.",
+    greaterTitle: "At least one die this high",
+    greaterLead:
+      "This calculates the probability of obtaining an outcome of o or greater on at least one of n d-sided dice.",
+    greaterExample:
+      "For example, the probability of rolling a 15 or higher on 2d20. Enter n as 2, d as 20, and o as 15. The result is 51%.",
+    complexTitle: "How many dice reach the target",
+    complexLead:
+      "This calculates the probability of obtaining k outcomes of o or greater on n d-sided dice. At least k adds every exact count from k through n.",
+    complexExample:
+      "For example, the probability of rolling at least 15 on 2 dice out of 6d20. Enter n as 6, d as 20, o as 15, and k as 2, and choose at least k. The exact-count term uses n! / (k! · (n − k)!). Adding the counts from 2 through 6 gives 57.98%.",
+    faceLabel: "Face",
+    faceCountTitle: "How many dice show one face",
+    faceCountLead:
+      "This calculates the chance that one face you choose shows on exactly k dice, or on at least k dice. Every face has the same chance, 1/d. At least k adds every exact count from k through n.",
+    faceCountExample:
+      "For example, exactly 3 ones on 4d20. Enter 4 dice, 20 sides, face 1, and 3 successes, and choose exactly. That is 4 × (1/20)^3 × (19/20), which is 0.0475%.",
+    modifierLabel: "Modifier (m)",
+    totalLabel: "Total (t)",
+    rollLabel: "Highest face",
+    countOnce: "Count it once",
+    rollAgain: "Roll again and add",
+    atLeastTotal: "At least the total",
+    exactlyTotal: "Exactly the total",
+    averageLabel: "Average total",
+    sumRollsRange: "Dice count must be from 1 to 40.",
+    sumSidesRange: "Sides must be from 2 to 100.",
+    modifierRange: "Modifier must be from -1000 to 1000.",
+    totalRange: "Total must be a number this roll can reach.",
+    chartTotal: "Total",
+    chartRolls: "Rolls",
+    sumTitle: "Total of the dice",
+    sumLead:
+      "This calculates the chance that n dice with d sides, plus a modifier, total exactly a number, or at least that number. You can also roll again when a die shows its highest face and add that roll. Extra rolls stop after 10.",
+    sumExample:
+      "For example, the chance that 2 dice with 6 sides total exactly 7. Enter 2 dice, 6 sides, modifier 0, and total 7, and choose exactly the total. The result is 16.67%. The average total is 7.",
+    keepModeLabel: "Which dice",
+    keepHighest: "Keep the highest",
+    keepLowest: "Keep the lowest",
+    dropLowest: "Drop the lowest",
+    dropLabel: "Dice to drop",
+    dropRange: "Drop at least 1 die, and keep at least 1.",
+    dropRollsRange: "Dice count must be from 2 to 12 when you drop dice.",
+    dropSidesRange: "Sides must be from 2 to 12 when you drop dice.",
+    keepTitle: "Keep or drop dice",
+    keepLead:
+      "This calculates the chance that the dice you keep meet a target. Keep the highest die, keep the lowest die, or drop the lowest dice and add what remains. Dropping dice uses up to 12 dice with up to 12 sides.",
+    keepExample:
+      "For example, the chance that the higher of 2 dice with 20 sides is 15 or more. Choose keep the highest, enter 2 dice, 20 sides, and target 15. The result is 51%.",
+    firstRoll: "First roll",
+    secondRoll: "Second roll",
+    higherLabel: "First is higher",
+    tieLabel: "Tie",
+    lowerLabel: "First is lower",
+    againstTitle: "One roll against another",
+    againstLead:
+      "This calculates the chance that the first total is higher, the chance the totals tie, and the chance the first total is lower. Each roll is a number of dice, a number of sides, and a modifier.",
+    againstExample:
+      "For example, one 6-sided die against another 6-sided die, with modifier 0 on both. The first total is higher 41.67% of the time. The totals tie 16.67% of the time.",
+    averageRolls: "Average rolls",
+    rollsForHalf: "Rolls for 50%",
+    rollsForMost: "Rolls for 90%",
+    untilTitle: "Rolls until a face appears",
+    untilLead:
+      "This calculates how many rolls it takes until one chosen face appears. Every face has the same chance, so you only set the number of sides. The average number of rolls equals the number of sides.",
+    untilExample:
+      "For example, a die with 20 sides. The average wait is 20 rolls. It takes 14 rolls to reach a 50% chance, and 45 rolls to reach a 90% chance.",
+  },
+  landing: {
+    kicker: "Fair dice",
+    title: "Exact chances for every roll",
+    lead: "Pick a question. Enter the dice. Read the exact chance, the fraction, and the formula.",
+    openFirst: "Open a calculator",
+    choose: "Choose a calculator",
+    stepPick: "Pick",
+    stepPickBody: "Choose the question that matches the roll.",
+    stepEnter: "Enter",
+    stepEnterBody: "Set the dice, the sides, and the target.",
+    stepRead: "Read",
+    stepReadBody: "See the chance, the chart, and the formula.",
+    sampleOneFace: "At least one 20",
+    sampleOneFaceMeta: "2d20",
+    sampleOneFaceMark: "9.75%",
+    sampleHigh: "15 or higher",
+    sampleHighMeta: "2d20",
+    sampleHighMark: "51%",
+    sampleTotal: "Total of 7",
+    sampleTotalMeta: "2d6",
+    sampleTotalMark: "16.67%",
+    humanBadge: "Human",
+    aiBadge: "AI",
+  },
+};
+
+export default en;
+export type TranslationCatalog = typeof en;

@@ -1,0 +1,171 @@
+import type { TranslationCatalog } from "./en";
+
+const it = {
+  common: {
+    toggleTheme: "Cambia tema",
+    chooseLanguage: "Scegli la lingua",
+    decreaseValue: "Diminuisci",
+    increaseValue: "Aumenta",
+    github: "GitHub",
+    copyright: "© {{year}} {{appName}}.",
+    close: "Chiudi",
+    toggleSidebar: "Mostra o nascondi la barra laterale",
+  },
+  dice: {
+    pageTitle: "Probabilità dei dadi",
+    pageDescription: "Probabilità esatte per dadi equilibrati.",
+    calculate: "Calcola",
+    formula: "Formula",
+    specificPlain:
+      "Questa pagina dice la probabilità che una faccia esca almeno una volta. Inserisci quanti dadi lanci e quante facce ha ogni dado, poi scegli Calcola. Con 2 dadi da 20 facce, la probabilità di almeno un 20 è 9,75%.",
+    greaterPlain:
+      "Questa pagina dice la probabilità che almeno un dado mostri un numero che scegli, o un numero più alto. Inserisci quanti dadi, quante facce e il numero più basso che conta, poi scegli Calcola. Con 2 dadi da 20 facce, la probabilità che almeno uno mostri 15 o più è 51%.",
+    complexPlain:
+      "Questa pagina dice la probabilità che più dadi mostrino ciascuno un numero che scegli, o un numero più alto. Scegli almeno per contare quel numero di dadi o più. Scegli esattamente per contare solo quel numero. Inserisci quanti dadi, quante facce, il numero più basso che conta e quanti dadi devono raggiungerlo, poi scegli Calcola. Con 6 dadi da 20 facce, la probabilità che almeno 2 mostrino 15 o più è 57,98%.",
+    faceCountPlain:
+      "Questa pagina dice la probabilità che una faccia che scegli esca su esattamente un certo numero di dadi, o su almeno quel numero. Ogni faccia ha la stessa probabilità. Scegli almeno per contare quel numero di dadi o più. Scegli esattamente per contare solo quel numero. Con 4 dadi da 20 facce, la probabilità di esattamente 3 uni è 0,0475%.",
+    sumPlain:
+      "Questa pagina dice la probabilità che i dadi diano un totale che scegli, o quel totale o più. Puoi aggiungere o togliere un numero fisso. Se tiri di nuovo quando un dado mostra la faccia più alta, ogni tiro in più viene sommato. I tiri in più si fermano dopo 10. La pagina mostra anche il totale medio. Con 2 dadi da 6 facce e niente aggiunto, la probabilità di esattamente 7 è 16,67%. Il totale medio è 7.",
+    keepPlain:
+      "Questa pagina dice la probabilità che i dadi che tieni raggiungano un numero che scegli. Puoi tenere il dado più alto, tenere il più basso, oppure mettere da parte i più bassi e sommare il resto. Mettere da parte i dadi funziona fino a 12 dadi, con fino a 12 facce ciascuno. Con 2 dadi da 20 facce, la probabilità che il più alto sia 15 o più è 51%.",
+    againstPlain:
+      "Questa pagina confronta due tiri. Mostra la probabilità che il primo totale sia più alto, la probabilità che i totali siano uguali e la probabilità che il primo totale sia più basso. Ogni tiro ha i propri dadi, le proprie facce e un numero che aggiungi o togli. Un dado da 6 facce contro un altro, senza niente aggiunto: il primo totale è più alto il 41,67% delle volte, e i totali coincidono il 16,67% delle volte.",
+    untilPlain:
+      "Questa pagina dice quanti tiri servono prima che esca una faccia. Ogni faccia ha la stessa probabilità, quindi inserisci solo quante facce ha il dado. Il numero medio di tiri è uguale al numero di facce. Con un dado da 20 facce, l’attesa media è di 20 tiri. Dopo 14 tiri la probabilità è 50%. Dopo 45 tiri è 90%.",
+    specificWhen: "Usalo quando ti serve che esca una faccia scelta.",
+    greaterWhen: "Usalo quando ti serve che un dado raggiunga un numero o più.",
+    complexWhen: "Usalo quando ti serve che più dadi raggiungano un numero o più.",
+    faceCountWhen: "Usalo quando ti serve una faccia scelta su un numero fisso di dadi.",
+    sumWhen: "Usalo quando ti serve che i dadi facciano un totale.",
+    keepWhen: "Usalo quando tieni alcuni dadi e metti da parte gli altri.",
+    againstWhen: "Usalo quando confronti un tiro con un altro.",
+    untilWhen: "Usalo quando aspetti che esca una faccia.",
+    copyFormula: "Copia la formula",
+    copyLatex: "Copia come LaTeX",
+    copyWolfram: "Copia come Wolfram Alpha",
+    copied: "Copiato",
+    rollsLabel: "Dadi (n)",
+    sidesLabel: "Facce (d)",
+    targetLabel: "Obiettivo (o)",
+    successesLabel: "Successi (k)",
+    modeLabel: "Conteggio",
+    atLeast: "Almeno k",
+    exactly: "Esattamente k",
+    resultLabel: "Probabilità",
+    fractionLabel: "Frazione",
+    oddsLabel: "Quote",
+    emptyResult: "Calcola per vedere la probabilità e il grafico.",
+    invalidInteger: "Inserisci un numero intero.",
+    rollsRange: "Il numero di dadi deve essere tra 1 e 200.",
+    sidesRange: "Le facce devono essere tra 2 e 1000.",
+    targetRange: "L’obiettivo deve essere tra 1 e il numero di facce.",
+    successesRange: "I successi devono essere tra 0 e il numero di dadi.",
+    chartDiceCount: "Dadi",
+    chartTarget: "Faccia obiettivo",
+    chartSuccesses: "Successi",
+    chartProbability: "Probabilità",
+    chartExactly: "Esattamente k",
+    chartAtLeast: "Almeno k",
+    chartOther: "Altri conteggi",
+    specificTitle: "Almeno una faccia specifica",
+    specificLead:
+      "Calcola la probabilità che una faccia scelta esca almeno una volta in n lanci di un dado con d facce.",
+    specificExample:
+      "Per esempio, la probabilità di ottenere almeno un 20 in 2d20. Inserisci n come 2 e d come 20. Il risultato è 9,75%.",
+    greaterTitle: "Almeno un dado così alto",
+    greaterLead: "Calcola la probabilità di ottenere o o più su almeno uno di n dadi con d facce.",
+    greaterExample:
+      "Per esempio, la probabilità di ottenere 15 o più in 2d20. Inserisci n come 2, d come 20 e o come 15. Il risultato è 51%.",
+    complexTitle: "Quanti dadi raggiungono l’obiettivo",
+    complexLead:
+      "Calcola la probabilità di ottenere k risultati di o o più su n dadi con d facce. Almeno k somma ogni conteggio esatto da k fino a n.",
+    complexExample:
+      "Per esempio, la probabilità di ottenere almeno 15 su 2 dadi di 6d20. Inserisci n come 6, d come 20, o come 15 e k come 2, e scegli almeno k. Il termine di un conteggio esatto usa n! / (k! · (n − k)!). Sommare i conteggi da 2 a 6 dà 57,98%.",
+    faceLabel: "Faccia",
+    faceCountTitle: "Quanti dadi mostrano una faccia",
+    faceCountLead:
+      "Calcola la probabilità che una faccia scelta esca su esattamente k dadi, oppure su almeno k dadi. Ogni faccia ha la stessa probabilità, 1/d. Almeno k somma ogni conteggio esatto da k fino a n.",
+    faceCountExample:
+      "Per esempio, esattamente 3 uno su 4d20. Inserisci 4 dadi, 20 facce, faccia 1 e 3 successi, e scegli esattamente. È 4 × (1/20)^3 × (19/20), cioè 0,0475%.",
+    modifierLabel: "Modificatore (m)",
+    totalLabel: "Totale (t)",
+    rollLabel: "Faccia più alta",
+    countOnce: "Contala una volta",
+    rollAgain: "Tira di nuovo e somma",
+    atLeastTotal: "Almeno il totale",
+    exactlyTotal: "Esattamente il totale",
+    averageLabel: "Totale medio",
+    sumRollsRange: "Il numero di dadi deve essere tra 1 e 40.",
+    sumSidesRange: "Le facce devono essere tra 2 e 100.",
+    modifierRange: "Il modificatore deve essere tra -1000 e 1000.",
+    totalRange: "Il totale deve essere un numero che questo tiro può raggiungere.",
+    chartTotal: "Totale",
+    chartRolls: "Tiri",
+    sumTitle: "Totale dei dadi",
+    sumLead:
+      "Calcola la probabilità che n dadi con d facce, più un modificatore, facciano esattamente un numero, oppure almeno quel numero. Puoi anche ritirare quando un dado mostra la faccia più alta e sommare quel tiro. I tiri extra si fermano dopo 10.",
+    sumExample:
+      "Per esempio, la probabilità che 2 dadi da 6 facce facciano esattamente 7. Inserisci 2 dadi, 6 facce, modificatore 0 e totale 7, e scegli esattamente il totale. Il risultato è 16,67%. Il totale medio è 7.",
+    keepModeLabel: "Quali dadi",
+    keepHighest: "Tieni il più alto",
+    keepLowest: "Tieni il più basso",
+    dropLowest: "Scarta il più basso",
+    dropLabel: "Dadi da scartare",
+    dropRange: "Scarta almeno 1 dado e tienine almeno 1.",
+    dropRollsRange: "Quando scarti dadi, il numero deve essere tra 2 e 12.",
+    dropSidesRange: "Quando scarti dadi, le facce devono essere tra 2 e 12.",
+    keepTitle: "Tieni o scarta i dadi",
+    keepLead:
+      "Calcola la probabilità che i dadi tenuti raggiungano un obiettivo. Tieni il più alto, tieni il più basso, oppure scarta i più bassi e somma ciò che resta. Lo scarto arriva fino a 12 dadi da 12 facce.",
+    keepExample:
+      "Per esempio, la probabilità che il più alto di 2 dadi da 20 facce sia 15 o più. Scegli tieni il più alto, inserisci 2 dadi, 20 facce e obiettivo 15. Il risultato è 51%.",
+    firstRoll: "Primo tiro",
+    secondRoll: "Secondo tiro",
+    higherLabel: "Il primo è più alto",
+    tieLabel: "Pareggio",
+    lowerLabel: "Il primo è più basso",
+    againstTitle: "Un tiro contro un altro",
+    againstLead:
+      "Calcola la probabilità che il primo totale sia più alto, la probabilità di pareggio e la probabilità che il primo totale sia più basso. Ogni tiro ha un numero di dadi, un numero di facce e un modificatore.",
+    againstExample:
+      "Per esempio, un dado da 6 facce contro un altro dado da 6 facce, con modificatore 0 su entrambi. Il primo totale è più alto il 41,67% delle volte. I totali sono pari il 16,67% delle volte.",
+    averageRolls: "Tiri medi",
+    rollsForHalf: "Tiri per il 50%",
+    rollsForMost: "Tiri per il 90%",
+    untilTitle: "Tiri prima che esca una faccia",
+    untilLead:
+      "Calcola quanti tiri servono prima che una faccia scelta esca. Ogni faccia ha la stessa probabilità, quindi indichi solo il numero di facce. Il numero medio di tiri è uguale al numero di facce.",
+    untilExample:
+      "Per esempio, un dado da 20 facce. L’attesa media è di 20 tiri. Servono 14 tiri per arrivare al 50% e 45 tiri per arrivare al 90%.",
+  },
+  nav: {
+    calculators: "Calcoli",
+    sidebarDescription: "Collegamenti a ogni calcolo dei dadi.",
+  },
+  landing: {
+    kicker: "Dadi equilibrati",
+    title: "La probabilità esatta di ogni tiro",
+    lead: "Scegli una domanda. Inserisci i dadi. Leggi la probabilità esatta, la frazione e la formula.",
+    openFirst: "Apri un calcolo",
+    choose: "Scegli un calcolo",
+    stepPick: "Scegli",
+    stepPickBody: "Scegli la domanda che corrisponde al tiro.",
+    stepEnter: "Inserisci",
+    stepEnterBody: "Imposta i dadi, le facce e l’obiettivo.",
+    stepRead: "Leggi",
+    stepReadBody: "Guarda la probabilità, il grafico e la formula.",
+    sampleOneFace: "Almeno un 20",
+    sampleOneFaceMeta: "2d20",
+    sampleOneFaceMark: "9,75%",
+    sampleHigh: "15 o più",
+    sampleHighMeta: "2d20",
+    sampleHighMark: "51%",
+    sampleTotal: "Totale 7",
+    sampleTotalMeta: "2d6",
+    sampleTotalMark: "16,67%",
+    humanBadge: "Umano",
+    aiBadge: "IA",
+  },
+} satisfies TranslationCatalog;
+
+export default it;

@@ -1,0 +1,171 @@
+import type { TranslationCatalog } from "./en";
+
+const fr = {
+  common: {
+    toggleTheme: "Changer le thème",
+    chooseLanguage: "Choisir la langue",
+    decreaseValue: "Diminuer",
+    increaseValue: "Augmenter",
+    github: "GitHub",
+    copyright: "© {{year}} {{appName}}.",
+    close: "Fermer",
+    toggleSidebar: "Afficher ou masquer la barre latérale",
+  },
+  dice: {
+    pageTitle: "Probabilités des dés",
+    pageDescription: "Chances exactes pour des dés équilibrés.",
+    calculate: "Calculer",
+    formula: "Formule",
+    specificPlain:
+      "Cette page donne la chance qu’une face apparaisse au moins une fois. Indiquez combien de dés vous lancez et combien de faces a chaque dé, puis choisissez Calculer. Avec 2 dés de 20 faces, la chance d’au moins un 20 est de 9,75 %.",
+    greaterPlain:
+      "Cette page donne la chance qu’au moins un dé montre un nombre que vous choisissez, ou un nombre plus haut. Indiquez le nombre de dés, le nombre de faces et le plus petit nombre qui compte, puis choisissez Calculer. Avec 2 dés de 20 faces, la chance qu’au moins un dé montre 15 ou plus est de 51 %.",
+    complexPlain:
+      "Cette page donne la chance que plusieurs dés montrent chacun un nombre que vous choisissez, ou un nombre plus haut. Choisissez au moins pour compter ce nombre de dés ou plus. Choisissez exactement pour compter seulement ce nombre. Indiquez le nombre de dés, le nombre de faces, le plus petit nombre qui compte et combien de dés doivent l’atteindre, puis choisissez Calculer. Avec 6 dés de 20 faces, la chance qu’au moins 2 montrent 15 ou plus est de 57,98 %.",
+    faceCountPlain:
+      "Cette page donne la chance qu’une face que vous choisissez apparaisse sur exactement un certain nombre de dés, ou sur au moins ce nombre. Chaque face a la même chance. Choisissez au moins pour compter ce nombre de dés ou plus. Choisissez exactement pour compter seulement ce nombre. Avec 4 dés de 20 faces, la chance d’obtenir exactement 3 uns est de 0,0475 %.",
+    sumPlain:
+      "Cette page donne la chance que les dés fassent un total que vous choisissez, ou ce total ou plus. Vous pouvez ajouter ou retrancher un nombre fixe. Si vous relancez quand un dé montre sa face la plus haute, chaque lancer en plus est ajouté. Les lancers en plus s’arrêtent après 10. La page montre aussi le total moyen. Avec 2 dés de 6 faces et rien d’ajouté, la chance d’obtenir exactement 7 est de 16,67 %. Le total moyen est 7.",
+    keepPlain:
+      "Cette page donne la chance que les dés que vous gardez atteignent un nombre que vous choisissez. Vous pouvez garder le dé le plus haut, garder le dé le plus bas, ou écarter les dés les plus bas et additionner le reste. Écarter des dés fonctionne jusqu’à 12 dés, avec jusqu’à 12 faces chacun. Avec 2 dés de 20 faces, la chance que le plus haut soit 15 ou plus est de 51 %.",
+    againstPlain:
+      "Cette page compare deux lancers. Elle montre la chance que le premier total soit plus haut, la chance que les totaux soient égaux, et la chance que le premier total soit plus bas. Chaque lancer a ses propres dés, ses faces et un nombre que vous ajoutez ou retranchez. Un dé à 6 faces contre un autre, sans rien d’ajouté : le premier total est plus haut 41,67 % du temps, et les totaux sont égaux 16,67 % du temps.",
+    untilPlain:
+      "Cette page indique combien de lancers il faut avant qu’une face apparaisse. Chaque face a la même chance, donc vous indiquez seulement le nombre de faces. Le nombre moyen de lancers est égal au nombre de faces. Sur un dé à 20 faces, l’attente moyenne est de 20 lancers. Après 14 lancers, la chance est de 50 %. Après 45 lancers, elle est de 90 %.",
+    specificWhen: "Utilisez ceci quand il vous faut qu’une face choisie sorte.",
+    greaterWhen: "Utilisez ceci quand il vous faut qu’un dé atteigne un nombre ou plus.",
+    complexWhen: "Utilisez ceci quand il vous faut que plusieurs dés atteignent un nombre ou plus.",
+    faceCountWhen: "Utilisez ceci quand il vous faut une face choisie sur un nombre fixé de dés.",
+    sumWhen: "Utilisez ceci quand il vous faut que les dés fassent un total.",
+    keepWhen: "Utilisez ceci quand vous gardez certains dés et écartez les autres.",
+    againstWhen: "Utilisez ceci quand vous comparez un lancer à un autre.",
+    untilWhen: "Utilisez ceci quand vous attendez qu’une face sorte.",
+    copyFormula: "Copier la formule",
+    copyLatex: "Copier en LaTeX",
+    copyWolfram: "Copier pour Wolfram Alpha",
+    copied: "Copié",
+    rollsLabel: "Dés (n)",
+    sidesLabel: "Faces (d)",
+    targetLabel: "Cible (o)",
+    successesLabel: "Succès (k)",
+    modeLabel: "Décompte",
+    atLeast: "Au moins k",
+    exactly: "Exactement k",
+    resultLabel: "Probabilité",
+    fractionLabel: "Fraction",
+    oddsLabel: "Cotes",
+    emptyResult: "Calculez pour voir la probabilité et le graphique.",
+    invalidInteger: "Saisissez un nombre entier.",
+    rollsRange: "Le nombre de dés doit être compris entre 1 et 200.",
+    sidesRange: "Le nombre de faces doit être compris entre 2 et 1000.",
+    targetRange: "La cible doit être comprise entre 1 et le nombre de faces.",
+    successesRange: "Les succès doivent être compris entre 0 et le nombre de dés.",
+    chartDiceCount: "Dés",
+    chartTarget: "Face cible",
+    chartSuccesses: "Succès",
+    chartProbability: "Probabilité",
+    chartExactly: "Exactement k",
+    chartAtLeast: "Au moins k",
+    chartOther: "Autres comptes",
+    specificTitle: "Au moins une face précise",
+    specificLead:
+      "Calcule la probabilité qu’une face choisie apparaisse au moins une fois sur n lancers d’un dé à d faces.",
+    specificExample:
+      "Par exemple, la probabilité d’obtenir au moins un 20 sur 2d20. Entrez 2 pour n et 20 pour d. Le résultat est 9,75 %.",
+    greaterTitle: "Au moins un dé aussi haut",
+    greaterLead: "Calcule la probabilité d’obtenir o ou plus sur au moins un de n dés à d faces.",
+    greaterExample:
+      "Par exemple, la probabilité d’obtenir 15 ou plus sur 2d20. Entrez 2 pour n, 20 pour d et 15 pour o. Le résultat est 51 %.",
+    complexTitle: "Combien de dés atteignent la cible",
+    complexLead:
+      "Calcule la probabilité d’obtenir k résultats de o ou plus sur n dés à d faces. Au moins k additionne chaque compte exact de k jusqu’à n.",
+    complexExample:
+      "Par exemple, la probabilité d’obtenir au moins 15 sur 2 dés parmi 6d20. Entrez 6 pour n, 20 pour d, 15 pour o et 2 pour k, puis choisissez au moins k. Le terme d’un compte exact utilise n! / (k! · (n − k)!). Additionner les comptes de 2 à 6 donne 57,98 %.",
+    faceLabel: "Face",
+    faceCountTitle: "Combien de dés montrent une face",
+    faceCountLead:
+      "Calcule la probabilité qu’une face choisie apparaisse sur exactement k dés, ou sur au moins k dés. Chaque face a la même probabilité, 1/d. Au moins k additionne chaque compte exact de k jusqu’à n.",
+    faceCountExample:
+      "Par exemple, exactement 3 uns sur 4d20. Entrez 4 dés, 20 faces, face 1 et 3 succès, puis choisissez exactement. Cela fait 4 × (1/20)^3 × (19/20), soit 0,0475 %.",
+    modifierLabel: "Modificateur (m)",
+    totalLabel: "Total (t)",
+    rollLabel: "Face la plus haute",
+    countOnce: "La compter une fois",
+    rollAgain: "Relancer et ajouter",
+    atLeastTotal: "Au moins le total",
+    exactlyTotal: "Exactement le total",
+    averageLabel: "Total moyen",
+    sumRollsRange: "Le nombre de dés doit être entre 1 et 40.",
+    sumSidesRange: "Le nombre de faces doit être entre 2 et 100.",
+    modifierRange: "Le modificateur doit être entre -1000 et 1000.",
+    totalRange: "Le total doit être un nombre que ce lancer peut atteindre.",
+    chartTotal: "Total",
+    chartRolls: "Lancers",
+    sumTitle: "Total des dés",
+    sumLead:
+      "Calcule la chance que n dés à d faces, plus un modificateur, fassent exactement un nombre, ou au moins ce nombre. Vous pouvez aussi relancer un dé qui montre sa face la plus haute et ajouter ce lancer. Les lancers en plus s’arrêtent après 10.",
+    sumExample:
+      "Par exemple, la chance que 2 dés à 6 faces fassent exactement 7. Entrez 2 dés, 6 faces, modificateur 0 et total 7, puis choisissez exactement le total. Le résultat est 16,67 %. Le total moyen est 7.",
+    keepModeLabel: "Quels dés",
+    keepHighest: "Garder le plus haut",
+    keepLowest: "Garder le plus bas",
+    dropLowest: "Retirer le plus bas",
+    dropLabel: "Dés à retirer",
+    dropRange: "Retirez au moins 1 dé et gardez-en au moins 1.",
+    dropRollsRange: "Quand vous retirez des dés, le nombre doit être entre 2 et 12.",
+    dropSidesRange: "Quand vous retirez des dés, les faces doivent être entre 2 et 12.",
+    keepTitle: "Garder ou retirer des dés",
+    keepLead:
+      "Calcule la chance que les dés gardés atteignent une cible. Gardez le plus haut, gardez le plus bas, ou retirez les plus bas et additionnez le reste. Retirer des dés va jusqu’à 12 dés de 12 faces.",
+    keepExample:
+      "Par exemple, la chance que le plus haut de 2 dés à 20 faces soit 15 ou plus. Choisissez garder le plus haut, entrez 2 dés, 20 faces et cible 15. Le résultat est 51 %.",
+    firstRoll: "Premier lancer",
+    secondRoll: "Second lancer",
+    higherLabel: "Le premier est plus haut",
+    tieLabel: "Égalité",
+    lowerLabel: "Le premier est plus bas",
+    againstTitle: "Un lancer contre un autre",
+    againstLead:
+      "Calcule la chance que le premier total soit plus haut, la chance que les totaux soient égaux, et la chance que le premier total soit plus bas. Chaque lancer a un nombre de dés, un nombre de faces et un modificateur.",
+    againstExample:
+      "Par exemple, un dé à 6 faces contre un autre dé à 6 faces, avec un modificateur 0 des deux côtés. Le premier total est plus haut 41,67 % du temps. Les totaux sont égaux 16,67 % du temps.",
+    averageRolls: "Lancers moyens",
+    rollsForHalf: "Lancers pour 50 %",
+    rollsForMost: "Lancers pour 90 %",
+    untilTitle: "Lancers avant qu’une face apparaisse",
+    untilLead:
+      "Calcule combien de lancers il faut avant qu’une face choisie apparaisse. Chaque face a la même chance, donc vous indiquez seulement le nombre de faces. Le nombre moyen de lancers est égal au nombre de faces.",
+    untilExample:
+      "Par exemple, un dé à 20 faces. L’attente moyenne est de 20 lancers. Il faut 14 lancers pour atteindre 50 % et 45 lancers pour atteindre 90 %.",
+  },
+  nav: {
+    calculators: "Calculs",
+    sidebarDescription: "Liens vers chaque calcul de dés.",
+  },
+  landing: {
+    kicker: "Dés équilibrés",
+    title: "La chance exacte de chaque lancer",
+    lead: "Choisissez une question. Indiquez les dés. Lisez la chance exacte, la fraction et la formule.",
+    openFirst: "Ouvrir un calcul",
+    choose: "Choisir un calcul",
+    stepPick: "Choisir",
+    stepPickBody: "Choisissez la question qui correspond au lancer.",
+    stepEnter: "Entrer",
+    stepEnterBody: "Indiquez les dés, les faces et la cible.",
+    stepRead: "Lire",
+    stepReadBody: "Voyez la chance, le graphique et la formule.",
+    sampleOneFace: "Au moins un 20",
+    sampleOneFaceMeta: "2d20",
+    sampleOneFaceMark: "9,75 %",
+    sampleHigh: "15 ou plus",
+    sampleHighMeta: "2d20",
+    sampleHighMark: "51 %",
+    sampleTotal: "Total de 7",
+    sampleTotalMeta: "2d6",
+    sampleTotalMark: "16,67 %",
+    humanBadge: "Humain",
+    aiBadge: "IA",
+  },
+} satisfies TranslationCatalog;
+
+export default fr;
