@@ -2,7 +2,6 @@ import { useEffect, type MouseEvent } from "react";
 import { useTranslation } from "react-i18next";
 
 import { Logo } from "@/components/brand/Logo";
-import { LanguageSelect } from "@/components/i18n/LanguageSelect";
 import { useCalculatorPath } from "@/components/layout/calculator-path-context";
 import { ThemeToggle } from "@/components/theme/theme-toggle";
 import {
@@ -21,14 +20,12 @@ import {
 import { useSidebar } from "@/components/ui/sidebar-context";
 import { CALCULATORS } from "@/lib/calculatorRoutes";
 import { isPlainClick } from "@/lib/isPlainClick";
-import { SITE } from "@/lib/site";
 
 const linkClassName = "h-auto whitespace-normal";
 
 export function AppSidebar() {
   const { t } = useTranslation("dice");
   const { t: tNav } = useTranslation("nav");
-  const { t: tCommon } = useTranslation("common");
   const { path, navigate } = useCalculatorPath();
   const { setOpenMobile } = useSidebar();
 
@@ -81,19 +78,8 @@ export function AppSidebar() {
         </SidebarGroup>
       </SidebarContent>
       <SidebarFooter>
-        <SidebarMenu>
-          <SidebarMenuItem>
-            <SidebarMenuButton
-              className={linkClassName}
-              render={<a href={SITE.githubUrl} target="_blank" rel="noopener noreferrer" />}
-            >
-              <span>{tCommon("github")}</span>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
-        </SidebarMenu>
         <div className="flex items-center gap-2 px-2">
           <ThemeToggle />
-          <LanguageSelect triggerClassName="w-full min-w-0" />
         </div>
       </SidebarFooter>
       <SidebarRail />
